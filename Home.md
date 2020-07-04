@@ -1,4 +1,4 @@
-# User's guide
+# FindMyProduct in essence
 
 FindMyProduct is a new mobile app, where it can be possible to detect objects in real time, helping people with shopping of groceries and supermarket products, it has some characteristics like recognizing objects with the phone camera.
 
