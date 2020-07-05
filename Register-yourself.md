@@ -1,3 +1,4 @@
+# Registration required
 FindMyProduct requires registration, therefore we ask the users to create an account or log in with it credentials.
 
 Registration includes the following process:
