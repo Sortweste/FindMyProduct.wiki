@@ -1,3 +1,4 @@
+# Linking a friend to a list
 Friends previously registered can be linked to a list, this may help to share your list of pending products in real time so every product is filled out. Therefore you may need to link a friend to a list the process needed is as follows:
 
 * Open a list, and ensure your list is the one to share, then tap on the icon as showed on the red circle marked.
