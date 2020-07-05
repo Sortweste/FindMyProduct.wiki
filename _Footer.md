@@ -1,4 +1,4 @@
 
 ***
 
-<p align="center"> Copyleft &#127279; FindMyProduct </p>
+<p align="center"> Copyleft ©; FindMyProduct </p>
