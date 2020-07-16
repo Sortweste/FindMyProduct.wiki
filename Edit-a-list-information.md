@@ -2,7 +2,7 @@
 
 Errors can be committed but the app allows you to change the list name, to do so, go as follows
 
-* In home page select and tap the desired list and swipe to the right until a green icon shows up and release
+* In home page select and tap the desired list and swipe to the right until a edit icon shows up and release
 
 <p align="center"><img src="https://github.com/Sortweste/FindMyProduct/blob/master/assets/Images/App%20Captures/pre_edit_list.png" alt="App list edit capture" width="250px" height="auto"></p>
 
